@@ -25,3 +25,7 @@
 ## Kiểm tra và giới hạn
 
 Xem [đề thử](tests/scenarios.md) và [kết quả thực tế](tests/results.md). Không suy rộng thử nghiệm văn bản thành bảo đảm về hành vi trên các mô hình khác, bảo mật hay chất lượng một ứng dụng. Thay đổi quyền, dữ liệu và phát hành vẫn cần quy trình kiểm soát của dự án.
+
+## Giấy phép
+
+Nội dung của repo này phát hành theo [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE): được dùng, sửa và chia sẻ, kể cả cho mục đích thương mại, miễn là ghi nguồn repo này. Bộ quy tắc là phần diễn giải và vận dụng tư tưởng của Trương Tiểu Long (张小龙); giấy phép không bao gồm tác phẩm gốc của tác giả hay bản dịch của bên thứ ba được trích dẫn.
