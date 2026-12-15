@@ -1,0 +1,2 @@
+## Xây dựng sản phẩm · Zhang v1
+Khi có quyết định về tính năng, luồng người dùng hoặc UI, trước khi đề xuất, sửa hoặc duyệt, hãy đọc `product-guidance/PRODUCT-RULES.md` và `product-guidance/zhang-product-thinking/SKILL.md` từ gốc dự án. Dùng các điểm kiểm tra nội bộ, không yêu cầu duyệt từng bước. Nếu thiếu tệp, báo rõ; không tự thay đổi phạm vi. Không áp dụng cho dịch thuật hay bảo trì thuần túy.
